@@ -1,0 +1,23 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (keep data private / avoid large files)
+data/*.csv
+data/*.parquet
+data/*.xlsx
+data/*.zip
+
+# Outputs
+outputs/
+*.joblib
+*.pkl
