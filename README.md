@@ -140,6 +140,9 @@ Eight models were trained in total:
 - Best balance of bias and variance  
 - Superior generalization vs. Ridge and Lasso  
 
+### Performance Note 
+According to instructor feedback, this was the strongest performance observed on this dataset across all offerings of the course to date and was awarded a bonus evaluation.
+
 ---
 
 ## ⚖️ Overfitting vs Underfitting Analysis
